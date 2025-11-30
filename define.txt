@@ -1,0 +1,19 @@
+start "Introduction"
+  this song is too good, the bad thing is that spotify always bothers me with
+  ads. I could pay if i had money... No way i wouldn't pay either.
+  shigatsu wa kimi no uso is one the best sad animes out there, shutout for angel beats.
+
+  "spotify" @ #set(bg-color: sky)
+  I surely wouldn't use spotify if it wasn't the only thing with a free-use
+  plan, but thinking about it if spotify were payed, probably would it be a lot
+  of alternatives.
+
+  ---
+
+  > “Scanning source files for patterns is cheap. Traversing a live DOM tree for the same info is slow, unpredictable, and scales poorly.”
+end.
+
+bin : 1100101
+
+take(bin)
+  .each(|x| ~x & 1)

@@ -1,0 +1,14 @@
+having a s.pos is awesome and necessary but having a new_line tracking is also
+necessary and for this is required to s.pos be reset at some point(when a
+new_line happens).
+
+i can't reset new_line 'cause i don't wanna lose my beatiful linear
+tokenization control to have one pretty much bidimensional, 'cause i'll need to
+use the column too.
+
+so i think am goonna copy the s.pos and use it as a way to lie the caller. But How?
+I was thinking in having a new variable and some how use the right vals but can i just do simple math and conditionals?
+
+
+take(bin)
+take
